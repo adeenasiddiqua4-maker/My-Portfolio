@@ -1,0 +1,10 @@
+Remove logo animation from video showcase
+
+Removes the 'Logo Animation' section and the associated `VideoCard` component from the `VideoShowcase.tsx` file.
+
+Replit-Commit-Author: Agent
+Replit-Commit-Session-Id: 64d7f065-09a5-4453-a904-adaa81940782
+Replit-Commit-Checkpoint-Type: full_checkpoint
+Replit-Commit-Event-Id: b28422e1-1fa7-4a1a-bafe-b59e108e7a36
+Replit-Commit-Screenshot-Url: https://storage.googleapis.com/screenshot-production-us-central1/43b4f606-0d4a-4f40-950d-f1f0009aee52/64d7f065-09a5-4453-a904-adaa81940782/hLMYfc4
+Replit-Helium-Checkpoint-Created: true
